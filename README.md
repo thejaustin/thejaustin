@@ -55,12 +55,12 @@ If my projects are useful to you and you would like to help keep them going:
 ## Recent activity
 
 <!--START_SECTION:activity-->
+- Opened issue [#107](https://github.com/thejaustin/AutoCat/issues/107) in [AutoCat](https://github.com/thejaustin/AutoCat/)
+- Opened issue [#24](https://github.com/thejaustin/ShizukuPlus-API/issues/24) in [ShizukuPlus-API](https://github.com/thejaustin/ShizukuPlus-API/)
 - Released [v2.6.0](https://github.com/thejaustin/MiniBlocksAddon/releases/tag/v2.6.0) of [MiniBlocksAddon](https://github.com/thejaustin/MiniBlocksAddon/)
 - Pre-released [v2.5.0](https://github.com/thejaustin/MiniBlocksAddon/releases/tag/v2.5.0) of [MiniBlocksAddon](https://github.com/thejaustin/MiniBlocksAddon/)
 - Pre-released [v2.4.0](https://github.com/thejaustin/MiniBlocksAddon/releases/tag/v2.4.0) of [MiniBlocksAddon](https://github.com/thejaustin/MiniBlocksAddon/)
 - Pre-released [v2.3.0](https://github.com/thejaustin/MiniBlocksAddon/releases/tag/v2.3.0) of [MiniBlocksAddon](https://github.com/thejaustin/MiniBlocksAddon/)
 - Pre-released [v2.2.0](https://github.com/thejaustin/MiniBlocksAddon/releases/tag/v2.2.0) of [MiniBlocksAddon](https://github.com/thejaustin/MiniBlocksAddon/)
 - Pre-released [v2.1.0](https://github.com/thejaustin/MiniBlocksAddon/releases/tag/v2.1.0) of [MiniBlocksAddon](https://github.com/thejaustin/MiniBlocksAddon/)
-- Pre-released [v2.0.1](https://github.com/thejaustin/MiniBlocksAddon/releases/tag/v2.0.1) of [MiniBlocksAddon](https://github.com/thejaustin/MiniBlocksAddon/)
-- Pre-released [v2.0.0](https://github.com/thejaustin/MiniBlocksAddon/releases/tag/v2.0.0) of [MiniBlocksAddon](https://github.com/thejaustin/MiniBlocksAddon/)
 <!--END_SECTION:activity-->
