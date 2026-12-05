@@ -14,7 +14,7 @@ I develop on my phone with AI coding assistants and review everything before it 
 
 | Project | Description | Language | Stars | Downloads |
 |---|---|---|--:|--:|
-| [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) | Shizuku fork combining Root, ADB and Dhizuku behind one backend, plus an extended API | Kotlin | <!-- STARS:ShizukuPlus -->1986<!-- /STARS --> | <!-- DL:ShizukuPlus -->257.9k<!-- /DL --> |
+| [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) | Shizuku fork combining Root, ADB and Dhizuku behind one backend, plus an extended API | Kotlin | <!-- STARS:ShizukuPlus -->1990<!-- /STARS --> | <!-- DL:ShizukuPlus -->259.0k<!-- /DL --> |
 | [ObtainiumPlus](https://github.com/thejaustin/ObtainiumPlus) | Fork of Obtainium with One UI styling and extra features | Dart | <!-- STARS:ObtainiumPlus -->146<!-- /STARS --> | <!-- DL:ObtainiumPlus -->7.9k<!-- /DL --> |
 | [Hexodus](https://github.com/thejaustin/hexodus) | Theming for Samsung One UI 8 on Shizuku, no root | Kotlin | <!-- STARS:hexodus -->69<!-- /STARS --> | <!-- DL:hexodus -->3.2k<!-- /DL --> |
 | [ShizukuPlus-API](https://github.com/thejaustin/ShizukuPlus-API) | API library and client bindings for ShizukuPlus | Java | <!-- STARS:ShizukuPlus-API -->117<!-- /STARS --> | <!-- DL:ShizukuPlus-API -->—<!-- /DL --> |
@@ -25,7 +25,7 @@ I develop on my phone with AI coding assistants and review everything before it 
 | [AppManager](https://github.com/thejaustin/AppManager) | Package manager fork with app archiving and wireless debugging setup | Kotlin | <!-- STARS:AppManager -->34<!-- /STARS --> | <!-- DL:AppManager -->999<!-- /DL --> |
 | [ContactsPlus](https://github.com/thejaustin/ContactsPlus) | Fossify Contacts fork with Material 3 Expressive | Kotlin | <!-- STARS:ContactsPlus -->11<!-- /STARS --> | <!-- DL:ContactsPlus -->350<!-- /DL --> |
 | [AutoCat](https://github.com/thejaustin/AutoCat) | Lawnchair fork with a Shizuku-powered recents screen | Java | <!-- STARS:AutoCat -->7<!-- /STARS --> | <!-- DL:AutoCat -->629<!-- /DL --> |
-| [MiniBlocksAddon](https://github.com/thejaustin/MiniBlocksAddon) | The Mini Blocks mod as a Bedrock add-on | JavaScript | <!-- STARS:MiniBlocksAddon -->0<!-- /STARS --> | <!-- DL:MiniBlocksAddon -->60<!-- /DL --> |
+| [MiniBlocksAddon](https://github.com/thejaustin/MiniBlocksAddon) | The Mini Blocks mod as a Bedrock add-on | JavaScript | <!-- STARS:MiniBlocksAddon -->1<!-- /STARS --> | <!-- DL:MiniBlocksAddon -->60<!-- /DL --> |
 | [afdroid](https://github.com/thejaustin/afdroid) | Material 3 Expressive F-Droid client | Kotlin | <!-- STARS:afdroid -->7<!-- /STARS --> | <!-- DL:afdroid -->—<!-- /DL --> |
 | [maps-timeline-viewer](https://github.com/thejaustin/maps-timeline-viewer) | Viewer for Google Maps Timeline exports | Dart | <!-- STARS:maps-timeline-viewer -->6<!-- /STARS --> | <!-- DL:maps-timeline-viewer -->—<!-- /DL --> |
 
@@ -38,9 +38,9 @@ Counts are release downloads and refresh hourly.
 <!-- GAINS -->
 | | 1h | 3h | 6h | 12h | 24h | 7d |
 |---|---|---|---|---|---|---|
-| Stars | +3 | +3 | +3 | +8 | +14 | +84 |
-| Downloads | +459 | +459 | +459 | +1.3k | +2.4k | +14.9k |
-| Followers | +0 | +0 | +0 | +1 | +1 | +6 |
+| Stars | +5 | +5 | +5 | +8 | +13 | +89 |
+| Downloads | +1.1k | +1.1k | +1.1k | +1.6k | +2.4k | +15.4k |
+| Followers | +2 | +2 | +2 | +2 | +3 | +8 |
 <!-- /GAINS -->
 
 </details>

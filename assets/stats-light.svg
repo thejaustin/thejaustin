@@ -5,22 +5,24 @@
 <text x="24" y="34" font-size="16" font-weight="600" fill="#0969da">thejaustin · live stats</text>
 <text x="24" y="64" font-size="13" fill="#656d76">Stars earned</text>
 <text x="196" y="64" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end">2.6k</text>
-<text class="g" x="202" y="64" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:0s;opacity:1">↑3</text>
-<text class="g" x="202" y="64" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:3s;opacity:0">↑3</text>
-<text class="g" x="202" y="64" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:6s;opacity:0">↑14</text>
-<text class="g" x="202" y="64" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:9s;opacity:0">↑84</text>
+<text class="g" x="202" y="64" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:0s;opacity:1">↑5</text>
+<text class="g" x="202" y="64" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:3s;opacity:0">↑5</text>
+<text class="g" x="202" y="64" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:6s;opacity:0">↑13</text>
+<text class="g" x="202" y="64" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:9s;opacity:0">↑89</text>
 <text x="24" y="88" font-size="13" fill="#656d76">Downloads</text>
-<text x="196" y="88" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end">282.2k</text>
-<text class="g" x="202" y="88" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:0s;opacity:1">↑459</text>
-<text class="g" x="202" y="88" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:3s;opacity:0">↑459</text>
+<text x="196" y="88" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end">283.3k</text>
+<text class="g" x="202" y="88" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:0s;opacity:1">↑1.1k</text>
+<text class="g" x="202" y="88" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:3s;opacity:0">↑1.1k</text>
 <text class="g" x="202" y="88" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:6s;opacity:0">↑2.4k</text>
-<text class="g" x="202" y="88" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:9s;opacity:0">↑14.9k</text>
+<text class="g" x="202" y="88" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:9s;opacity:0">↑15.4k</text>
 <text x="24" y="112" font-size="13" fill="#656d76">Public repos</text>
 <text x="196" y="112" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end">40</text>
 <text x="24" y="136" font-size="13" fill="#656d76">Followers</text>
-<text x="196" y="136" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end">256</text>
-<text class="g" x="202" y="136" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:6s;opacity:0">↑1</text>
-<text class="g" x="202" y="136" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:9s;opacity:0">↑6</text>
+<text x="196" y="136" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end">258</text>
+<text class="g" x="202" y="136" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:0s;opacity:1">↑2</text>
+<text class="g" x="202" y="136" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:3s;opacity:0">↑2</text>
+<text class="g" x="202" y="136" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:6s;opacity:0">↑3</text>
+<text class="g" x="202" y="136" font-size="11" font-weight="600" fill="#1a7f37" style="animation-delay:9s;opacity:0">↑8</text>
 <text class="g" x="24" y="204" font-size="11" fill="#656d76" style="animation-delay:0s;opacity:1">↑ new in the last 1h</text>
 <text class="g" x="24" y="204" font-size="11" fill="#656d76" style="animation-delay:3s;opacity:0">↑ new in the last 6h</text>
 <text class="g" x="24" y="204" font-size="11" fill="#656d76" style="animation-delay:6s;opacity:0">↑ new in the last 24h</text>
@@ -28,15 +30,15 @@
 <text x="262" y="64" font-size="13" fill="#656d76">Top languages</text>
 <clipPath id="cffffff"><rect x="262" y="74" width="194" height="8" rx="4"/></clipPath>
 <g clip-path="url(#cffffff)">
-<rect x="262.0" y="74" width="153.0" height="8" fill="#A97BFF"/>
-<rect x="415.0" y="74" width="33.7" height="8" fill="#B07219"/>
+<rect x="262.0" y="74" width="152.9" height="8" fill="#A97BFF"/>
+<rect x="414.9" y="74" width="33.8" height="8" fill="#B07219"/>
 <rect x="448.7" y="74" width="2.9" height="8" fill="#00B4AB"/>
 <rect x="451.6" y="74" width="2.2" height="8" fill="#3572A5"/>
 <rect x="453.8" y="74" width="2.2" height="8" fill="#89E051"/>
 </g>
 <circle cx="267" cy="100" r="5" fill="#A97BFF"/>
 <text x="280" y="104" font-size="12" fill="#1f2328">Kotlin</text>
-<text x="456" y="104" font-size="12" fill="#656d76" text-anchor="end">76.7%</text>
+<text x="456" y="104" font-size="12" fill="#656d76" text-anchor="end">76.6%</text>
 <circle cx="267" cy="120" r="5" fill="#B07219"/>
 <text x="280" y="124" font-size="12" fill="#1f2328">Java</text>
 <text x="456" y="124" font-size="12" fill="#656d76" text-anchor="end">16.9%</text>
