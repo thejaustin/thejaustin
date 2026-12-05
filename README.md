@@ -55,12 +55,12 @@ If my projects are useful to you and you would like to help keep them going:
 ## Recent activity
 
 <!--START_SECTION:activity-->
+- Closed issue [#18](https://github.com/thejaustin/ShizukuPlus-API/issues/18) in [ShizukuPlus-API](https://github.com/thejaustin/ShizukuPlus-API/)
+- Closed issue [#728](https://github.com/thejaustin/ShizukuPlus/issues/728) in [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus/)
 - Opened issue [#113](https://github.com/thejaustin/AutoCat/issues/113) in [AutoCat](https://github.com/thejaustin/AutoCat/)
 - Opened issue [#112](https://github.com/thejaustin/AutoCat/issues/112) in [AutoCat](https://github.com/thejaustin/AutoCat/)
 - Opened issue [#111](https://github.com/thejaustin/AutoCat/issues/111) in [AutoCat](https://github.com/thejaustin/AutoCat/)
 - Opened issue [#110](https://github.com/thejaustin/AutoCat/issues/110) in [AutoCat](https://github.com/thejaustin/AutoCat/)
 - Opened issue [#109](https://github.com/thejaustin/AutoCat/issues/109) in [AutoCat](https://github.com/thejaustin/AutoCat/)
 - Opened issue [#108](https://github.com/thejaustin/AutoCat/issues/108) in [AutoCat](https://github.com/thejaustin/AutoCat/)
-- Opened issue [#107](https://github.com/thejaustin/AutoCat/issues/107) in [AutoCat](https://github.com/thejaustin/AutoCat/)
-- Opened issue [#24](https://github.com/thejaustin/ShizukuPlus-API/issues/24) in [ShizukuPlus-API](https://github.com/thejaustin/ShizukuPlus-API/)
 <!--END_SECTION:activity-->
