@@ -14,13 +14,13 @@ I develop on my phone with AI coding assistants and review everything before it 
 
 | Project | Description | Language | Stars | Downloads |
 |---|---|---|--:|--:|
-| [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) | Shizuku fork combining Root, ADB and Dhizuku behind one backend, plus an extended API | Kotlin | <!-- STARS:ShizukuPlus -->2102<!-- /STARS --> | <!-- DL:ShizukuPlus -->276.0k<!-- /DL --> |
-| [ObtainiumPlus](https://github.com/thejaustin/ObtainiumPlus) | Fork of Obtainium with One UI styling and extra features | Dart | <!-- STARS:ObtainiumPlus -->153<!-- /STARS --> | <!-- DL:ObtainiumPlus -->8.0k<!-- /DL --> |
+| [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) | Shizuku fork combining Root, ADB and Dhizuku behind one backend, plus an extended API | Kotlin | <!-- STARS:ShizukuPlus -->2108<!-- /STARS --> | <!-- DL:ShizukuPlus -->277.2k<!-- /DL --> |
+| [ObtainiumPlus](https://github.com/thejaustin/ObtainiumPlus) | Fork of Obtainium with One UI styling and extra features | Dart | <!-- STARS:ObtainiumPlus -->154<!-- /STARS --> | <!-- DL:ObtainiumPlus -->8.0k<!-- /DL --> |
 | [Hexodus](https://github.com/thejaustin/hexodus) | Theming for Samsung One UI 8 on Shizuku, no root | Kotlin | <!-- STARS:hexodus -->72<!-- /STARS --> | <!-- DL:hexodus -->3.4k<!-- /DL --> |
 | [ShizukuPlus-API](https://github.com/thejaustin/ShizukuPlus-API) | API library and client bindings for ShizukuPlus | Java | <!-- STARS:ShizukuPlus-API -->122<!-- /STARS --> | <!-- DL:ShizukuPlus-API -->—<!-- /DL --> |
 | [ShaRemove](https://github.com/thejaustin/sharemove) | Hide unused apps from the share sheet, Open with and the installer | Kotlin | <!-- STARS:sharemove -->57<!-- /STARS --> | <!-- DL:sharemove -->1.8k<!-- /DL --> |
 | [termux-ai-app](https://github.com/thejaustin/termux-ai-app) | Termux-based terminal app with Claude Code built in | Java | <!-- STARS:termux-ai-app -->70<!-- /STARS --> | <!-- DL:termux-ai-app -->1.6k<!-- /DL --> |
-| [SuperShade](https://github.com/thejaustin/SuperShade) | Custom notification shade with One UI, Pixel and Material styles | Kotlin | <!-- STARS:SuperShade -->48<!-- /STARS --> | <!-- DL:SuperShade -->6.9k<!-- /DL --> |
+| [SuperShade](https://github.com/thejaustin/SuperShade) | Custom notification shade with One UI, Pixel and Material styles | Kotlin | <!-- STARS:SuperShade -->48<!-- /STARS --> | <!-- DL:SuperShade -->7.0k<!-- /DL --> |
 | [pearity](https://github.com/thejaustin/pearity) | Three-state toggles for Samsung One UI settings | Kotlin | <!-- STARS:pearity -->20<!-- /STARS --> | <!-- DL:pearity -->1.5k<!-- /DL --> |
 | [AppManager](https://github.com/thejaustin/AppManager) | Package manager fork with app archiving and wireless debugging setup | Kotlin | <!-- STARS:AppManager -->35<!-- /STARS --> | <!-- DL:AppManager -->1.0k<!-- /DL --> |
 | [ContactsPlus](https://github.com/thejaustin/ContactsPlus) | Fossify Contacts fork with Material 3 Expressive | Kotlin | <!-- STARS:ContactsPlus -->11<!-- /STARS --> | <!-- DL:ContactsPlus -->363<!-- /DL --> |
@@ -38,9 +38,9 @@ Counts are release downloads and refresh hourly.
 <!-- GAINS -->
 | | 1h | 3h | 6h | 12h | 24h | 7d |
 |---|---|---|---|---|---|---|
-| Stars | +4 | +4 | +4 | +4 | +19 | +134 |
-| Downloads | +1k | +1k | +1k | +1k | +2.8k | +16.6k |
-| Followers | +0 | +0 | +0 | +0 | +1 | +9 |
+| Stars | +7 | +7 | +7 | +7 | +11 | +134 |
+| Downloads | +1.4k | +1.4k | +1.4k | +1.4k | +2.4k | +16.1k |
+| Followers | +1 | +1 | +1 | +1 | +1 | +9 |
 <!-- /GAINS -->
 
 </details>
