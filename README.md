@@ -14,7 +14,7 @@ I develop on my phone with AI coding assistants and review everything before it 
 
 | Project | Description | Language | Stars | Downloads |
 |---|---|---|--:|--:|
-| [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) | Shizuku fork combining Root, ADB and Dhizuku behind one backend, plus an extended API | Kotlin | <!-- STARS:ShizukuPlus -->2142<!-- /STARS --> | <!-- DL:ShizukuPlus -->282.2k<!-- /DL --> |
+| [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) | Shizuku fork combining Root, ADB and Dhizuku behind one backend, plus an extended API | Kotlin | <!-- STARS:ShizukuPlus -->2144<!-- /STARS --> | <!-- DL:ShizukuPlus -->282.6k<!-- /DL --> |
 | [ObtainiumPlus](https://github.com/thejaustin/ObtainiumPlus) | Fork of Obtainium with One UI styling and extra features | Dart | <!-- STARS:ObtainiumPlus -->156<!-- /STARS --> | <!-- DL:ObtainiumPlus -->8.2k<!-- /DL --> |
 | [Hexodus](https://github.com/thejaustin/hexodus) | Theming for Samsung One UI 8 on Shizuku, no root | Kotlin | <!-- STARS:hexodus -->73<!-- /STARS --> | <!-- DL:hexodus -->3.4k<!-- /DL --> |
 | [ShizukuPlus-API](https://github.com/thejaustin/ShizukuPlus-API) | API library and client bindings for ShizukuPlus | Java | <!-- STARS:ShizukuPlus-API -->122<!-- /STARS --> | <!-- DL:ShizukuPlus-API -->—<!-- /DL --> |
@@ -38,8 +38,8 @@ Counts are release downloads and refresh hourly.
 <!-- GAINS -->
 | | 1h | 3h | 6h | 12h | 24h | 7d |
 |---|---|---|---|---|---|---|
-| Stars | +8 | +8 | +8 | +17 | +17 | +112 |
-| Downloads | +1.2k | +1.2k | +1.2k | +2.6k | +2.6k | +15.1k |
+| Stars | +2 | +2 | +2 | +10 | +19 | +114 |
+| Downloads | +508 | +508 | +508 | +1.7k | +3.1k | +15.6k |
 | Followers | +0 | +0 | +0 | +0 | +0 | +7 |
 <!-- /GAINS -->
 
