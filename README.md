@@ -14,10 +14,10 @@ I develop on my phone with AI coding assistants and review everything before it 
 
 | Project | Description | Language | Stars | Downloads |
 |---|---|---|--:|--:|
-| [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) | Shizuku fork combining Root, ADB and Dhizuku behind one backend, plus an extended API | Kotlin | <!-- STARS:ShizukuPlus -->2180<!-- /STARS --> | <!-- DL:ShizukuPlus -->286.1k<!-- /DL --> |
+| [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) | Shizuku fork combining Root, ADB and Dhizuku behind one backend, plus an extended API | Kotlin | <!-- STARS:ShizukuPlus -->2185<!-- /STARS --> | <!-- DL:ShizukuPlus -->287.3k<!-- /DL --> |
 | [ObtainiumPlus](https://github.com/thejaustin/ObtainiumPlus) | Fork of Obtainium with One UI styling and extra features | Dart | <!-- STARS:ObtainiumPlus -->157<!-- /STARS --> | <!-- DL:ObtainiumPlus -->8.2k<!-- /DL --> |
 | [Hexodus](https://github.com/thejaustin/hexodus) | Theming for Samsung One UI 8 on Shizuku, no root | Kotlin | <!-- STARS:hexodus -->73<!-- /STARS --> | <!-- DL:hexodus -->3.4k<!-- /DL --> |
-| [ShizukuPlus-API](https://github.com/thejaustin/ShizukuPlus-API) | API library and client bindings for ShizukuPlus | Java | <!-- STARS:ShizukuPlus-API -->122<!-- /STARS --> | <!-- DL:ShizukuPlus-API -->—<!-- /DL --> |
+| [ShizukuPlus-API](https://github.com/thejaustin/ShizukuPlus-API) | API library and client bindings for ShizukuPlus | Java | <!-- STARS:ShizukuPlus-API -->123<!-- /STARS --> | <!-- DL:ShizukuPlus-API -->—<!-- /DL --> |
 | [ShaRemove](https://github.com/thejaustin/sharemove) | Hide unused apps from the share sheet, Open with and the installer | Kotlin | <!-- STARS:sharemove -->59<!-- /STARS --> | <!-- DL:sharemove -->1.8k<!-- /DL --> |
 | [termux-ai-app](https://github.com/thejaustin/termux-ai-app) | Termux-based terminal app with Claude Code built in | Java | <!-- STARS:termux-ai-app -->71<!-- /STARS --> | <!-- DL:termux-ai-app -->1.6k<!-- /DL --> |
 | [SuperShade](https://github.com/thejaustin/SuperShade) | Custom notification shade with One UI, Pixel and Material styles | Kotlin | <!-- STARS:SuperShade -->49<!-- /STARS --> | <!-- DL:SuperShade -->7.4k<!-- /DL --> |
@@ -25,7 +25,7 @@ I develop on my phone with AI coding assistants and review everything before it 
 | [AppManager](https://github.com/thejaustin/AppManager) | Package manager fork with app archiving and wireless debugging setup | Kotlin | <!-- STARS:AppManager -->35<!-- /STARS --> | <!-- DL:AppManager -->1.0k<!-- /DL --> |
 | [ContactsPlus](https://github.com/thejaustin/ContactsPlus) | Fossify Contacts fork with Material 3 Expressive | Kotlin | <!-- STARS:ContactsPlus -->11<!-- /STARS --> | <!-- DL:ContactsPlus -->365<!-- /DL --> |
 | [AutoCat](https://github.com/thejaustin/AutoCat) | Lawnchair fork with a Shizuku-powered recents screen | Java | <!-- STARS:AutoCat -->7<!-- /STARS --> | <!-- DL:AutoCat -->637<!-- /DL --> |
-| [MiniBlocksAddon](https://github.com/thejaustin/MiniBlocksAddon) | The Mini Blocks mod as a Bedrock add-on | JavaScript | <!-- STARS:MiniBlocksAddon -->4<!-- /STARS --> | <!-- DL:MiniBlocksAddon -->91<!-- /DL --> |
+| [MiniBlocksAddon](https://github.com/thejaustin/MiniBlocksAddon) | The Mini Blocks mod as a Bedrock add-on | JavaScript | <!-- STARS:MiniBlocksAddon -->4<!-- /STARS --> | <!-- DL:MiniBlocksAddon -->93<!-- /DL --> |
 | [afdroid](https://github.com/thejaustin/afdroid) | Material 3 Expressive F-Droid client | Kotlin | <!-- STARS:afdroid -->9<!-- /STARS --> | <!-- DL:afdroid -->—<!-- /DL --> |
 | [maps-timeline-viewer](https://github.com/thejaustin/maps-timeline-viewer) | Viewer for Google Maps Timeline exports | Dart | <!-- STARS:maps-timeline-viewer -->6<!-- /STARS --> | <!-- DL:maps-timeline-viewer -->—<!-- /DL --> |
 
@@ -38,9 +38,9 @@ Counts are release downloads and refresh hourly.
 <!-- GAINS -->
 | | 1h | 3h | 6h | 12h | 24h | 7d |
 |---|---|---|---|---|---|---|
-| Stars | +9 | +9 | +9 | +17 | +34 | +136 |
-| Downloads | +894 | +894 | +894 | +1.6k | +3.2k | +16.6k |
-| Followers | +1 | +1 | +1 | +0 | +2 | +8 |
+| Stars | +7 | +7 | +7 | +16 | +30 | +133 |
+| Downloads | +1.2k | +1.2k | +1.2k | +2.1k | +3.6k | +16.8k |
+| Followers | +1 | +1 | +1 | +2 | +1 | +8 |
 <!-- /GAINS -->
 
 </details>
