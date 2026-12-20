@@ -14,9 +14,9 @@ I develop on my phone with AI coding assistants and review everything before it 
 
 | Project | Description | Language | Stars | Downloads |
 |---|---|---|--:|--:|
-| [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) | Shizuku fork combining Root, ADB and Dhizuku behind one backend, plus an extended API | Kotlin | <!-- STARS:ShizukuPlus -->2206<!-- /STARS --> | <!-- DL:ShizukuPlus -->290.3k<!-- /DL --> |
+| [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) | Shizuku fork combining Root, ADB and Dhizuku behind one backend, plus an extended API | Kotlin | <!-- STARS:ShizukuPlus -->2207<!-- /STARS --> | <!-- DL:ShizukuPlus -->290.5k<!-- /DL --> |
 | [ObtainiumPlus](https://github.com/thejaustin/ObtainiumPlus) | Fork of Obtainium with One UI styling and extra features | Dart | <!-- STARS:ObtainiumPlus -->157<!-- /STARS --> | <!-- DL:ObtainiumPlus -->8.3k<!-- /DL --> |
-| [Hexodus](https://github.com/thejaustin/hexodus) | Theming for Samsung One UI 8 on Shizuku, no root | Kotlin | <!-- STARS:hexodus -->73<!-- /STARS --> | <!-- DL:hexodus -->3.4k<!-- /DL --> |
+| [Hexodus](https://github.com/thejaustin/hexodus) | Theming for Samsung One UI 8 on Shizuku, no root | Kotlin | <!-- STARS:hexodus -->73<!-- /STARS --> | <!-- DL:hexodus -->3.5k<!-- /DL --> |
 | [ShizukuPlus-API](https://github.com/thejaustin/ShizukuPlus-API) | API library and client bindings for ShizukuPlus | Java | <!-- STARS:ShizukuPlus-API -->123<!-- /STARS --> | <!-- DL:ShizukuPlus-API -->—<!-- /DL --> |
 | [ShaRemove](https://github.com/thejaustin/sharemove) | Hide unused apps from the share sheet, Open with and the installer | Kotlin | <!-- STARS:sharemove -->59<!-- /STARS --> | <!-- DL:sharemove -->1.9k<!-- /DL --> |
 | [termux-ai-app](https://github.com/thejaustin/termux-ai-app) | Termux-based terminal app with Claude Code built in | Java | <!-- STARS:termux-ai-app -->71<!-- /STARS --> | <!-- DL:termux-ai-app -->1.6k<!-- /DL --> |
@@ -38,9 +38,9 @@ Counts are release downloads and refresh hourly.
 <!-- GAINS -->
 | | 1h | 3h | 6h | 12h | 24h | 7d |
 |---|---|---|---|---|---|---|
-| Stars | +3 | +3 | +10 | +15 | +20 | +121 |
-| Downloads | +266 | +266 | +866 | +1.7k | +2.7k | +16.6k |
-| Followers | +0 | +0 | +1 | +1 | +1 | +7 |
+| Stars | +1 | +1 | +4 | +16 | +20 | +122 |
+| Downloads | +224 | +224 | +490 | +1.9k | +2.6k | +16.8k |
+| Followers | +0 | +0 | +0 | +1 | +1 | +7 |
 <!-- /GAINS -->
 
 </details>
