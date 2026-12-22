@@ -14,20 +14,20 @@ I develop on my phone with AI coding assistants and review everything before it 
 
 | Project | Description | Language | Stars | Downloads |
 |---|---|---|--:|--:|
-| [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) | Shizuku fork combining Root, ADB and Dhizuku behind one backend, plus an extended API | Kotlin | <!-- STARS:ShizukuPlus -->0<!-- /STARS --> | <!-- DL:ShizukuPlus -->295.8k<!-- /DL --> |
-| [ObtainiumPlus](https://github.com/thejaustin/ObtainiumPlus) | Fork of Obtainium with One UI styling and extra features | Dart | <!-- STARS:ObtainiumPlus -->0<!-- /STARS --> | <!-- DL:ObtainiumPlus -->8.3k<!-- /DL --> |
-| [Hexodus](https://github.com/thejaustin/hexodus) | Theming for Samsung One UI 8 on Shizuku, no root | Kotlin | <!-- STARS:hexodus -->0<!-- /STARS --> | <!-- DL:hexodus -->3.5k<!-- /DL --> |
-| [ShizukuPlus-API](https://github.com/thejaustin/ShizukuPlus-API) | API library and client bindings for ShizukuPlus | Java | <!-- STARS:ShizukuPlus-API -->0<!-- /STARS --> | <!-- DL:ShizukuPlus-API -->—<!-- /DL --> |
-| [ShaRemove](https://github.com/thejaustin/sharemove) | Hide unused apps from the share sheet, Open with and the installer | Kotlin | <!-- STARS:sharemove -->0<!-- /STARS --> | <!-- DL:sharemove -->1.9k<!-- /DL --> |
-| [termux-ai-app](https://github.com/thejaustin/termux-ai-app) | Termux-based terminal app with Claude Code built in | Java | <!-- STARS:termux-ai-app -->0<!-- /STARS --> | <!-- DL:termux-ai-app -->1.6k<!-- /DL --> |
-| [SuperShade](https://github.com/thejaustin/SuperShade) | Custom notification shade with One UI, Pixel and Material styles | Kotlin | <!-- STARS:SuperShade -->0<!-- /STARS --> | <!-- DL:SuperShade -->7.7k<!-- /DL --> |
-| [pearity](https://github.com/thejaustin/pearity) | Three-state toggles for Samsung One UI settings | Kotlin | <!-- STARS:pearity -->0<!-- /STARS --> | <!-- DL:pearity -->1.6k<!-- /DL --> |
-| [AppManager](https://github.com/thejaustin/AppManager) | Package manager fork with app archiving and wireless debugging setup | Kotlin | <!-- STARS:AppManager -->0<!-- /STARS --> | <!-- DL:AppManager -->1.0k<!-- /DL --> |
-| [ContactsPlus](https://github.com/thejaustin/ContactsPlus) | Fossify Contacts fork with Material 3 Expressive | Kotlin | <!-- STARS:ContactsPlus -->0<!-- /STARS --> | <!-- DL:ContactsPlus -->366<!-- /DL --> |
-| [AutoCat](https://github.com/thejaustin/AutoCat) | Lawnchair fork with a Shizuku-powered recents screen | Java | <!-- STARS:AutoCat -->0<!-- /STARS --> | <!-- DL:AutoCat -->641<!-- /DL --> |
-| [MiniBlocksAddon](https://github.com/thejaustin/MiniBlocksAddon) | The Mini Blocks mod as a Bedrock add-on | JavaScript | <!-- STARS:MiniBlocksAddon -->0<!-- /STARS --> | <!-- DL:MiniBlocksAddon -->101<!-- /DL --> |
-| [afdroid](https://github.com/thejaustin/afdroid) | Material 3 Expressive F-Droid client | Kotlin | <!-- STARS:afdroid -->0<!-- /STARS --> | <!-- DL:afdroid -->—<!-- /DL --> |
-| [maps-timeline-viewer](https://github.com/thejaustin/maps-timeline-viewer) | Viewer for Google Maps Timeline exports | Dart | <!-- STARS:maps-timeline-viewer -->0<!-- /STARS --> | <!-- DL:maps-timeline-viewer -->—<!-- /DL --> |
+| [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) | Shizuku fork combining Root, ADB and Dhizuku behind one backend, plus an extended API | Kotlin | <!-- STARS:ShizukuPlus -->2248<!-- /STARS --> | <!-- DL:ShizukuPlus -->296.2k<!-- /DL --> |
+| [ObtainiumPlus](https://github.com/thejaustin/ObtainiumPlus) | Fork of Obtainium with One UI styling and extra features | Dart | <!-- STARS:ObtainiumPlus -->158<!-- /STARS --> | <!-- DL:ObtainiumPlus -->8.3k<!-- /DL --> |
+| [Hexodus](https://github.com/thejaustin/hexodus) | Theming for Samsung One UI 8 on Shizuku, no root | Kotlin | <!-- STARS:hexodus -->73<!-- /STARS --> | <!-- DL:hexodus -->3.5k<!-- /DL --> |
+| [ShizukuPlus-API](https://github.com/thejaustin/ShizukuPlus-API) | API library and client bindings for ShizukuPlus | Java | <!-- STARS:ShizukuPlus-API -->124<!-- /STARS --> | <!-- DL:ShizukuPlus-API -->—<!-- /DL --> |
+| [ShaRemove](https://github.com/thejaustin/sharemove) | Hide unused apps from the share sheet, Open with and the installer | Kotlin | <!-- STARS:sharemove -->60<!-- /STARS --> | <!-- DL:sharemove -->1.9k<!-- /DL --> |
+| [termux-ai-app](https://github.com/thejaustin/termux-ai-app) | Termux-based terminal app with Claude Code built in | Java | <!-- STARS:termux-ai-app -->71<!-- /STARS --> | <!-- DL:termux-ai-app -->1.6k<!-- /DL --> |
+| [SuperShade](https://github.com/thejaustin/SuperShade) | Custom notification shade with One UI, Pixel and Material styles | Kotlin | <!-- STARS:SuperShade -->53<!-- /STARS --> | <!-- DL:SuperShade -->7.8k<!-- /DL --> |
+| [pearity](https://github.com/thejaustin/pearity) | Three-state toggles for Samsung One UI settings | Kotlin | <!-- STARS:pearity -->20<!-- /STARS --> | <!-- DL:pearity -->1.6k<!-- /DL --> |
+| [AppManager](https://github.com/thejaustin/AppManager) | Package manager fork with app archiving and wireless debugging setup | Kotlin | <!-- STARS:AppManager -->35<!-- /STARS --> | <!-- DL:AppManager -->1.0k<!-- /DL --> |
+| [ContactsPlus](https://github.com/thejaustin/ContactsPlus) | Fossify Contacts fork with Material 3 Expressive | Kotlin | <!-- STARS:ContactsPlus -->12<!-- /STARS --> | <!-- DL:ContactsPlus -->366<!-- /DL --> |
+| [AutoCat](https://github.com/thejaustin/AutoCat) | Lawnchair fork with a Shizuku-powered recents screen | Java | <!-- STARS:AutoCat -->7<!-- /STARS --> | <!-- DL:AutoCat -->641<!-- /DL --> |
+| [MiniBlocksAddon](https://github.com/thejaustin/MiniBlocksAddon) | The Mini Blocks mod as a Bedrock add-on | JavaScript | <!-- STARS:MiniBlocksAddon -->4<!-- /STARS --> | <!-- DL:MiniBlocksAddon -->101<!-- /DL --> |
+| [afdroid](https://github.com/thejaustin/afdroid) | Material 3 Expressive F-Droid client | Kotlin | <!-- STARS:afdroid -->9<!-- /STARS --> | <!-- DL:afdroid -->—<!-- /DL --> |
+| [maps-timeline-viewer](https://github.com/thejaustin/maps-timeline-viewer) | Viewer for Google Maps Timeline exports | Dart | <!-- STARS:maps-timeline-viewer -->6<!-- /STARS --> | <!-- DL:maps-timeline-viewer -->—<!-- /DL --> |
 
 Counts are release downloads and refresh hourly.
 
@@ -38,9 +38,9 @@ Counts are release downloads and refresh hourly.
 <!-- GAINS -->
 | | 1h | 3h | 6h | 12h | 24h | 7d |
 |---|---|---|---|---|---|---|
-| Stars | +9 | +9 | +9 | +14 | +20 | +136 |
-| Downloads | +798 | +798 | +798 | +1.3k | +2.7k | +17.1k |
-| Followers | +1 | +1 | +1 | +1 | +2 | +5 |
+| Stars | +0 | +0 | +9 | +9 | +17 | +136 |
+| Downloads | +358 | +358 | +1.2k | +1.2k | +2.1k | +17.5k |
+| Followers | +0 | +0 | +1 | +1 | +2 | +5 |
 <!-- /GAINS -->
 
 </details>
