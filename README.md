@@ -14,8 +14,8 @@ I develop on my phone with AI coding assistants and review everything before it 
 
 | Project | Description | Language | Stars | Downloads |
 |---|---|---|--:|--:|
-| [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) | Shizuku fork combining Root, ADB and Dhizuku behind one backend, plus an extended API | Kotlin | <!-- STARS:ShizukuPlus -->2299<!-- /STARS --> | <!-- DL:ShizukuPlus -->303.3k<!-- /DL --> |
-| [ObtainiumPlus](https://github.com/thejaustin/ObtainiumPlus) | Fork of Obtainium with One UI styling and extra features | Dart | <!-- STARS:ObtainiumPlus -->159<!-- /STARS --> | <!-- DL:ObtainiumPlus -->8.3k<!-- /DL --> |
+| [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) | Shizuku fork combining Root, ADB and Dhizuku behind one backend, plus an extended API | Kotlin | <!-- STARS:ShizukuPlus -->2299<!-- /STARS --> | <!-- DL:ShizukuPlus -->303.7k<!-- /DL --> |
+| [ObtainiumPlus](https://github.com/thejaustin/ObtainiumPlus) | Fork of Obtainium with One UI styling and extra features | Dart | <!-- STARS:ObtainiumPlus -->160<!-- /STARS --> | <!-- DL:ObtainiumPlus -->8.3k<!-- /DL --> |
 | [Hexodus](https://github.com/thejaustin/hexodus) | Theming for Samsung One UI 8 on Shizuku, no root | Kotlin | <!-- STARS:hexodus -->73<!-- /STARS --> | <!-- DL:hexodus -->3.5k<!-- /DL --> |
 | [ShizukuPlus-API](https://github.com/thejaustin/ShizukuPlus-API) | API library and client bindings for ShizukuPlus | Java | <!-- STARS:ShizukuPlus-API -->125<!-- /STARS --> | <!-- DL:ShizukuPlus-API -->—<!-- /DL --> |
 | [ShaRemove](https://github.com/thejaustin/sharemove) | Hide unused apps from the share sheet, Open with and the installer | Kotlin | <!-- STARS:sharemove -->60<!-- /STARS --> | <!-- DL:sharemove -->1.9k<!-- /DL --> |
@@ -38,9 +38,9 @@ Counts are release downloads and refresh hourly.
 <!-- GAINS -->
 | | 1h | 3h | 6h | 12h | 24h | 7d |
 |---|---|---|---|---|---|---|
-| Stars | +7 | +7 | +13 | +13 | +18 | +123 |
-| Downloads | +631 | +631 | +1.3k | +1.3k | +2.7k | +14.8k |
-| Followers | +0 | +0 | +0 | +0 | +2 | +5 |
+| Stars | +1 | +1 | +8 | +14 | +14 | +117 |
+| Downloads | +397 | +397 | +1k | +1.7k | +2.4k | +14.6k |
+| Followers | +0 | +0 | +0 | +0 | +1 | +4 |
 <!-- /GAINS -->
 
 </details>
