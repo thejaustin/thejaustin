@@ -55,12 +55,12 @@ If my projects are useful to you and you would like to help keep them going:
 ## Recent activity
 
 <!--START_SECTION:activity-->
+- Opened issue [#2283](https://github.com/sameerasw/essentials/issues/2283) in [essentials](https://github.com/sameerasw/essentials/)
+- Closed issue [#688](https://github.com/thejaustin/ShizukuPlus/issues/688) in [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus/)
+- Closed issue [#705](https://github.com/thejaustin/ShizukuPlus/issues/705) in [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus/)
+- Closed issue [#761](https://github.com/thejaustin/ShizukuPlus/issues/761) in [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus/)
+- Closed issue [#756](https://github.com/thejaustin/ShizukuPlus/issues/756) in [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus/)
+- Closed issue [#754](https://github.com/thejaustin/ShizukuPlus/issues/754) in [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus/)
+- Closed issue [#747](https://github.com/thejaustin/ShizukuPlus/issues/747) in [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus/)
 - Closed issue [#480](https://github.com/thejaustin/ObtainiumPlus/issues/480) in [ObtainiumPlus](https://github.com/thejaustin/ObtainiumPlus/)
-- Closed issue [#478](https://github.com/thejaustin/ObtainiumPlus/issues/478) in [ObtainiumPlus](https://github.com/thejaustin/ObtainiumPlus/)
-- Closed issue [#382](https://github.com/thejaustin/ObtainiumPlus/issues/382) in [ObtainiumPlus](https://github.com/thejaustin/ObtainiumPlus/)
-- Closed issue [#434](https://github.com/thejaustin/ObtainiumPlus/issues/434) in [ObtainiumPlus](https://github.com/thejaustin/ObtainiumPlus/)
-- Closed issue [#475](https://github.com/thejaustin/ObtainiumPlus/issues/475) in [ObtainiumPlus](https://github.com/thejaustin/ObtainiumPlus/)
-- Closed issue [#463](https://github.com/thejaustin/ObtainiumPlus/issues/463) in [ObtainiumPlus](https://github.com/thejaustin/ObtainiumPlus/)
-- Closed issue [#464](https://github.com/thejaustin/ObtainiumPlus/issues/464) in [ObtainiumPlus](https://github.com/thejaustin/ObtainiumPlus/)
-- Closed issue [#465](https://github.com/thejaustin/ObtainiumPlus/issues/465) in [ObtainiumPlus](https://github.com/thejaustin/ObtainiumPlus/)
 <!--END_SECTION:activity-->
