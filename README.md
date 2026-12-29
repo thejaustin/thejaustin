@@ -62,5 +62,4 @@ If my projects are useful to you and you would like to help keep them going:
 - Closed issue [#756](https://github.com/thejaustin/ShizukuPlus/issues/756) in [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus/)
 - Closed issue [#754](https://github.com/thejaustin/ShizukuPlus/issues/754) in [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus/)
 - Closed issue [#747](https://github.com/thejaustin/ShizukuPlus/issues/747) in [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus/)
-- Closed issue [#480](https://github.com/thejaustin/ObtainiumPlus/issues/480) in [ObtainiumPlus](https://github.com/thejaustin/ObtainiumPlus/)
 <!--END_SECTION:activity-->
