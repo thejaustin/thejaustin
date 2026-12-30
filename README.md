@@ -58,8 +58,4 @@ If my projects are useful to you and you would like to help keep them going:
 - Opened issue [#2283](https://github.com/sameerasw/essentials/issues/2283) in [essentials](https://github.com/sameerasw/essentials/)
 - Closed issue [#688](https://github.com/thejaustin/ShizukuPlus/issues/688) in [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus/)
 - Closed issue [#705](https://github.com/thejaustin/ShizukuPlus/issues/705) in [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus/)
-- Closed issue [#761](https://github.com/thejaustin/ShizukuPlus/issues/761) in [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus/)
-- Closed issue [#756](https://github.com/thejaustin/ShizukuPlus/issues/756) in [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus/)
-- Closed issue [#754](https://github.com/thejaustin/ShizukuPlus/issues/754) in [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus/)
-- Closed issue [#747](https://github.com/thejaustin/ShizukuPlus/issues/747) in [ShizukuPlus](https://github.com/thejaustin/ShizukuPlus/)
 <!--END_SECTION:activity-->
